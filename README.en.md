@@ -1,6 +1,6 @@
 # Open Gateway xGMobile (OGW Android)
 
-🇧🇷 [Leia em português](README.pt-BR.md)
+🇧🇷 [Leia em português](README.md)
 
 Android demo app for the **Open Gateway** (CAMARA) network APIs. It signs users in by phone number (Number Verification, SIM Swap, Device Swap), validates identity data with KYC Match, runs a simulated ride-sharing flow protected by several APIs (including SMS 2FA and Scam Signal), and lists the Open Gateway operations triggered by the app.
 
