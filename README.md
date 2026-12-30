@@ -2,13 +2,16 @@
 
 🇺🇸 [Read in English](README.en.md)
 
-Aplicativo Android de demonstração das APIs de rede do **Open Gateway** (CAMARA). Ele autentica o usuário pelo número de telefone (Number Verification, SIM Swap, Device Swap), valida dados de identidade com KYC Match, executa um fluxo simulado de carona compartilhada protegido por várias APIs (incluindo SMS 2FA e Scam Signal) e lista as operações do Open Gateway disparadas pelo app.
+Aplicativo Android de demonstração das APIs do **Open Gateway** (CAMARA). Ele autentica o usuário pelo número de telefone (Number Verification, SIM Swap, Device Swap), valida dados de identidade com KYC Match, executa um fluxo simulado de carona compartilhada protegido por várias APIs (incluindo SMS 2FA e Scam Signal) e lista as operações do Open Gateway disparadas pelo app. Para que ele funcione, é necessário o projeto de [backend](https://github.com/inatelcrr/app_open_gateway_backend), que deve ser hospedado na AWS.
 
 · Desenvolvido pelo xGMobile - Centro de Competência EMBRAPII Inatel em Redes 5G e 6G.
 
 📖 Deseja conhecer mais sobre Open Gateway? Conheça nossos **cursos de capacitação online**:
 - [Capacitação em Open Gateway - Android](https://online.inatel.br/curso/capacitacao-em-open-gateway-android/)
 - [Capacitação em Open Gateway - iOS](https://online.inatel.br/curso/capacitacao-em-open-gateway-ios/)
+
+Conheça também o projeto para iOS, que se encontra no seguinte repositório:
+- [Aplicativo iOS](https://github.com/inatelcrr/app_open_gateway_ios)
 
 · Tags: Open Gateway, Kotlin, Jetpack Compose, Hilt, Room + SQLCipher, Retrofit/OkHttp, AWS Cognito
 
